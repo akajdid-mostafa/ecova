@@ -17,18 +17,31 @@ A premium marketing website for a modern clean-energy company — blending biolo
 
 ## Preview
 
-> Add your screenshots in `public/preview/` and they will appear here.
-
 <div align="center">
-  <img src="public/preview/home.png" alt="Home" width="80%" />
-  <br/><br/>
-  <img src="public/preview/about.png" alt="About" width="80%" />
-  <br/><br/>
-  <img src="public/preview/services.png" alt="Services" width="80%" />
-  <br/><br/>
-  <img src="public/preview/projects.png" alt="Projects" width="80%" />
-  <br/><br/>
-  <img src="public/preview/contact.png" alt="Contact" width="80%" />
+
+### 🏠 Home
+<img src="public/preview/Home.png" alt="Home" width="85%" />
+
+<br/>
+
+### 💎 Our Value
+<img src="public/preview/Our Value.png" alt="Our Value" width="85%" />
+
+<br/>
+
+### ⚙️ Services
+<img src="public/preview/Services.png" alt="Services" width="85%" />
+
+<br/>
+
+### 💬 Testimonials
+<img src="public/preview/Testimonials.png" alt="Testimonials" width="85%" />
+
+<br/>
+
+### 📩 Contact
+<img src="public/preview/contact.png" alt="Contact" width="85%" />
+
 </div>
 
 ---
@@ -168,12 +181,14 @@ ecova/
 
 ---
 
-## Adding Screenshots
+## Adding More Screenshots
 
 1. Take screenshots of your sections
 2. Place them in `public/preview/`
-3. Name them: `home.png`, `about.png`, `services.png`, `projects.png`, `contact.png`
-4. The README will display them automatically in the Preview section above
+3. Add the `<img>` tag in the Preview section above
+4. The README will display them automatically
+
+**Current screenshots:** `Home.png`, `Our Value.png`, `Services.png`, `Testimonials.png`, `contact.png`
 
 ---
 
